@@ -1,36 +1,71 @@
 iso3,Country,Count
-ARG,Argentina,7
+ARG,Argentina,18
+ABW,Aruba,2
 AUS,Australia,7
+AUT,Austria,4
+BEL,Belgium,4
+Unknown code,Bosnia,1
+BRA,Brazil,40
 BGR,Bulgaria,3
 KHM,Cambodia,3
-CHL,Chile,4
-CHN,China,4
-COL,Colombia,5
-CRI,Costa Rica,1
-DNK,Denmark,1
-ECU,Ecuador,3
+CAN,Canada,21
+CHL,Chile,6
+CHN,China,11
+COL,Colombia,8
+Unknown code,Columbia,1
+CRI,Costa Rica,2
+HRV,Croatia,3
+Unknown code,Czechoslovakia,3
+DNK,Denmark,3
+ECU,Ecuador,4
 EGY,Egypt,4
-SLV,El Salvador,2
-FRA,France,31
-DEU,Germany,3
-Unknown code,Guadalajara,1
-GTM,Guatemala,3
+SLV,El Salvador,5
+Unknown code,England,14
+FIN,Finland,1
+FRA,France,75
+DEU,Germany,62
+Unknown code,Germany [?],1
+GRC,Greece,10
+Unknown code,Guadalajara,2
+Unknown code,Guanajuato,1
+GTM,Guatemala,4
+Unknown code,Holland,2
 HND,Honduras,1
+HUN,Hungary,7
+ITA,Italy,30
 JPN,Japan,5
+LUX,Luxembourg,1
+MDG,Madagascar,1
 MYS,Malaysia,7
-MEX,Mexico,10
+MEX,Mexico,85
+NLD,Netherlands,13
+MKD,North Macedonia,1
+NOR,Norway,1
 PAN,Panama,2
-PER,Peru,3
-PHL,Philippines,1
-Unknown code,Phillipines,2
+PER,Peru,6
+PHL,Philippines,3
+POL,Poland,4
+PRT,Portugal,9
+PRI,Puerto Rico,2
+Unknown code,Russia,5
+SRB,Serbia,4
 SGP,Singapore,3
+Unknown code,Slovenia?,0
+ZAF,South Africa,1
 Unknown code,South Korea,8
-ESP,Spain,5
+Unknown code,Soviet Union,18
+ESP,Spain,31
 SWE,Sweden,5
-CHE,Switzerland,6
-Unknown code,Syria,2
+CHE,Switzerland,16
+Unknown code,Syria,3
 Unknown code,Taiwan,4
-Unknown code,Trinidad,1
-USA,United States,274
-URY,Uruguay,2
-Unknown code,Venezuela,5
+Unknown code,Trinidad,2
+TUN,Tunisia,2
+Unknown code,Turkey,1
+Unknown code,USA,1873
+Unknown code,USA OR Spain?,1
+URY,Uruguay,9
+Unknown code,Venezuela,6
+Unknown code,Virtual,3
+Unknown code,Yugoslavia,1
+ZMB,Zambia,1
