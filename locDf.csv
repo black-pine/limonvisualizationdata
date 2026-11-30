@@ -4,7 +4,7 @@ ABW,Aruba,2
 AUS,Australia,7
 AUT,Austria,4
 BEL,Belgium,4
-Unknown code,Bosnia,1
+BIH,Bosnia,1
 BRA,Brazil,40
 BGR,Bulgaria,3
 KHM,Cambodia,3
@@ -15,12 +15,12 @@ COL,Colombia,8
 Unknown code,Columbia,1
 CRI,Costa Rica,2
 HRV,Croatia,3
-Unknown code,Czechoslovakia,3
+CZE,Czechoslovakia,3
 DNK,Denmark,3
 ECU,Ecuador,4
 EGY,Egypt,4
 SLV,El Salvador,5
-Unknown code,England,14
+GBR,England,14
 FIN,Finland,1
 FRA,France,75
 DEU,Germany,62
@@ -29,7 +29,7 @@ GRC,Greece,10
 Unknown code,Guadalajara,2
 Unknown code,Guanajuato,1
 GTM,Guatemala,4
-Unknown code,Holland,2
+NLD,Holland,2
 HND,Honduras,1
 HUN,Hungary,7
 ITA,Italy,30
@@ -47,25 +47,25 @@ PHL,Philippines,3
 POL,Poland,4
 PRT,Portugal,9
 PRI,Puerto Rico,2
-Unknown code,Russia,5
+RUS,Russia,5
 SRB,Serbia,4
 SGP,Singapore,3
 Unknown code,Slovenia?,0
 ZAF,South Africa,1
-Unknown code,South Korea,8
+KOR,South Korea,8
 Unknown code,Soviet Union,18
 ESP,Spain,31
 SWE,Sweden,5
 CHE,Switzerland,16
-Unknown code,Syria,3
-Unknown code,Taiwan,4
-Unknown code,Trinidad,2
+SYR,Syria,3
+TWN,Taiwan,4
+TTO,Trinidad,2
 TUN,Tunisia,2
 Unknown code,Turkey,1
-Unknown code,USA,1872
+USA,USA,1872
 Unknown code,USA OR Spain?,1
 URY,Uruguay,9
-Unknown code,Venezuela,6
+VEN,Venezuela,6
 Unknown code,Virtual,3
-Unknown code,Yugoslavia,1
+SVN,Yugoslavia,1
 ZMB,Zambia,1
