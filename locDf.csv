@@ -11,8 +11,7 @@ KHM,Cambodia,3
 CAN,Canada,21
 CHL,Chile,6
 CHN,China,11
-COL,Colombia,8
-Unknown code,Columbia,1
+COL,Colombia,9
 CRI,Costa Rica,2
 HRV,Croatia,3
 CZE,Czechoslovakia,3
@@ -26,18 +25,18 @@ FRA,France,75
 DEU,Germany,62
 Unknown code,Germany [?],1
 GRC,Greece,10
-Unknown code,Guadalajara,2
-Unknown code,Guanajuato,1
 GTM,Guatemala,4
 NLD,Holland,2
 HND,Honduras,1
 HUN,Hungary,7
 ITA,Italy,30
 JPN,Japan,5
+Unknown code,"Latvia
+(Soviet Union)",4
 LUX,Luxembourg,1
 MDG,Madagascar,1
 MYS,Malaysia,7
-MEX,Mexico,85
+MEX,Mexico,88
 NLD,Netherlands,13
 MKD,North Macedonia,1
 NOR,Norway,1
@@ -48,12 +47,13 @@ POL,Poland,4
 PRT,Portugal,9
 PRI,Puerto Rico,2
 RUS,Russia,5
+Unknown code,"Russia
+(Soviet Union)",10
 SRB,Serbia,4
 SGP,Singapore,3
 Unknown code,Slovenia?,0
 ZAF,South Africa,1
 KOR,South Korea,8
-Unknown code,Soviet Union,18
 ESP,Spain,31
 SWE,Sweden,5
 CHE,Switzerland,16
@@ -64,6 +64,8 @@ TUN,Tunisia,2
 Unknown code,Turkey,1
 USA,USA,1872
 Unknown code,USA OR Spain?,1
+Unknown code,"Ukraine
+(Soviet Union)",4
 URY,Uruguay,9
 VEN,Venezuela,6
 Unknown code,Virtual,3
