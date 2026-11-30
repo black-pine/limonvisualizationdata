@@ -1,0 +1,313 @@
+Lon,Lat,City,Region,Country,Count
+-60.70868,-31.64881,Santa Fe,Santa Fe,Argentina,1
+-60.63932,-32.94682,Rosario,Santa Fe,Argentina,1
+151.1903,-33.90015,"Newton, Sydney",New South Wales,Australia,3
+14.28611,48.30639,Linz,Upper Austria,Austria,1
+3.71667,51.05,Ghent,Flanders,Belgium,1
+18.35644,43.84864,Sarajevo,Federation of B&H,Bosnia and Herzegovina,1
+18.35644,43.84864,Sarajevo,Federation of B&H,Bosnia and Herzegovina,2
+-43.18223,-22.90642,Rio de Janeiro,Rio de Janeiro,Brazil,13
+-46.63611,-23.5475,Sao Paolo,São Paulo,Brazil,3
+-51.23019,-30.03283,Porto Alegre,Rio Grande do Sul,Brazil,7
+-38.49096,-12.97563,Salvador,Bahia,Brazil,1
+23.32415,42.69751,Sofia,Sofia-Capital,Bulgaria,3
+104.91601,11.56245,Phnom Penh,Phnom Penh,Cambodia,3
+-73.58781,45.50884,"Montreal, Quebec",Quebec,Canada,1
+-71.21454,46.81228,Quebec City,Quebec,Canada,1
+-71.21454,46.81228,"Quebec City, Quebec",Quebec,Canada,2
+-73.58781,45.50884,Montreal,Quebec,Canada,5
+-75.69812,45.41117,"Ottawa, Ontario",Ontario,Canada,1
+-70.64827,-33.45694,Santiago,Santiago Metropolitan,Chile,4
+-72.9675,-43.74778,Fruitillar,Aysén,Chile,2
+-75.57151,6.245,Medellin,Antioquia,Colombia,1
+-84.08489,9.93388,San Jose,San José,Costa Rica,2
+14.44241,45.32673,Rijeka,Primorje-Gorski Kotar,Croatia,1
+14.42076,50.08804,Prague,Prague,Czechia,2
+-79.88621,-2.19616,Guayaquil,Guayas,Ecuador,1
+-78.52495,-0.22985,Quito,Pichincha,Ecuador,3
+-89.18718,13.68935,San Salvador,San Salvador Department,El Salvador,1
+0.00123,43.23339,Ibos-Tarbes,Occitanie,France,1
+4.84789,45.74906,Lyon,Rhône-Alpes,France,10
+2.21757,48.82292,Sevres,Île-de-France,France,1
+2.3488,48.85341,Paris,Île-de-France,France,35
+6.82748,47.50808,Sochaux,Bourgogne,France,2
+4.82823,46.31407,Macon,Bourgogne,France,1
+0.34348,46.58261,Poitiers,New Aquitaine,France,1
+4.31086,45.59787,Saint Galmier,Rhône-Alpes,France,1
+6.17269,49.11911,Metz,Grand Est,France,1
+0.20251,48.0021,Mans,Pays de la Loire,France,1
+1.04582,49.40076,Grand Quevilly,Normandy,France,1
+3.17456,50.69421,Roubaix/Nord-Pas-de-Calais,Hauts-de-France,France,1
+9.99302,53.55073,Hamburg,Hamburg,Germany,1
+9.35623,52.10397,Hameln,Lower Saxony,Germany,1
+11.97947,51.48158,Halle,Saxony-Anhalt,Germany,1
+7.32555,52.52269,Lingen,Lower Saxony,Germany,2
+7.70281,51.37547,Iserlohn,North Rhine-Westphalia,Germany,2
+8.44641,49.48121,Ludwigshafen,Rheinland-Pfalz,Germany,1
+6.98432,51.0303,Leverkusen,North Rhine-Westphalia,Germany,3
+6.68504,51.19807,Neuss,North Rhine-Westphalia,Germany,1
+7.66457,47.61497,Lörrach,Baden-Wurttemberg,Germany,2
+6.95,50.93333,Koln,North Rhine-Westphalia,Germany,4
+9.19161,48.89731,Ludwigsburg,Baden-Wurttemberg,Germany,1
+8.37853,51.90693,Gütersloh,North Rhine-Westphalia,Germany,1
+8.91455,52.28953,Minden,North Rhine-Westphalia,Germany,1
+7.1925,51.17983,Remscheid,North Rhine-Westphalia,Germany,2
+9.67518,50.55162,Fulda,Hesse,Germany,1
+10.98856,49.47593,Fürth,Bavaria,Germany,2
+11.57549,48.13743,Munich,Bavaria,Germany,1
+12.08187,50.88029,Gera,Thuringia,Germany,1
+8.34482,51.67369,Lippstadt,North Rhine-Westphalia,Germany,1
+23.64619,37.94203,Piraeus,Attica,Greece,5
+-90.51327,14.64072,Guatamala City,Guatemala,Guatemala,2
+-90.51327,14.64072,Guatemala City,Guatemala,Guatemala,2
+114.17469,22.27832,Hong Kong,,Hong Kong,5
+10.50447,43.84369,Lucca,Tuscany,Italy,1
+12.51133,41.89193,Rome,Lazio,Italy,5
+11.79022,45.06982,Rovigo,Veneto,Italy,1
+10.92539,44.64783,Modena,Emilia-Romagna,Italy,1
+12.68904,41.70706,Genzano,Lazio,Italy,1
+13.1333,41.83006,Piglio,Lazio,Italy,1
+12.4,44,San Marino,Emilia-Romagna,Italy,1
+14.79328,40.67545,Salerno,Campania,Italy,1
+12.85735,42.40476,Rieti,Lazio,Italy,1
+17.31921,40.82641,Sierra,Apulia,Italy,1
+11.24626,43.77925,Firenze,Tuscany,Italy,0
+136.90641,35.18147,Nagoya,Aichi,Japan,1
+24.10589,56.946,Riga,Riga,Latvia,4
+5.98056,49.49583,Esch-Sur-Alzette,Esch-sur-Alzette,Luxembourg,1
+101.9381,2.7297,Seremban,Negeri Sembilan,Malaysia,1
+100.25848,5.37677,Penang,Penang,Malaysia,2
+101.0829,4.5841,"Ipoh, Perak",Perak,Malaysia,2
+-103.34622,20.67639,"Gobierno de Jalisco, Guadalajara",Jalisco,Mexico,2
+-101.2591,21.01858,Guanajuato,Guanajuato,Mexico,18
+-100.31721,25.68435,Monterey,Nuevo León,Mexico,2
+-99.12766,19.42847,Mexico City,Mexico City,Mexico,42
+-101.68253,21.12183,"Leon, Guanajuato",Guanajuato,Mexico,1
+-100.97135,22.15234,San Louis Potosí,San Luis Potosí,Mexico,1
+-103.34749,20.67738,Guadalajara,Jalisco,Mexico,2
+-108.99825,25.79097,Los Mochis,Sinaloa,Mexico,3
+-107.5,25,Sinaloa,Sinaloa,Mexico,1
+-100.31721,25.68435,Monterrey,Nuevo León,Mexico,3
+-106.41885,23.22163,Mazatlan,Sinaloa,Mexico,4
+21.43141,41.99646,Skopje,Grad Skopje,North Macedonia,1
+-79.51973,8.9936,Panama City,Panamá,Panama,1
+-77.02824,-12.04318,Lima,Lima Province,Peru,6
+120.9822,14.6042,Manila,National Capital Region,Philippines,2
+19.93658,50.06143,Krakow,Lesser Poland,Poland,1
+-9.1498,38.72509,Lisbon,Lisbon,Portugal,7
+-8.61097,41.1485,Porto,Porto,Portugal,1
+-7.83333,38.58333,Evora,Évora,Portugal,1
+-66.10572,18.46633,San Juan,San Juan,Puerto Rico,2
+-65.95739,18.38078,North Carolina,Carolina,Puerto Rico,1
+31.71667,60.01667,Leningrad,Leningradskaya Oblast',Russia,5
+37.61781,55.75204,Moscow,Moscow,Russia,5
+37.61781,55.75204,Moscow,Moscow,Russia,1
+103.88694,1.29778,Katong,,Singapore,2
+14.50513,46.05108,Ljubljana,Ljubljana,Slovenia,1
+126.9784,37.566,Seoul,Seoul,South Korea,4
+-3.70256,40.4165,Madrid,Madrid,Spain,20
+-1.97499,43.31283,San Sebastian,Basque Country,Spain,2
+-16.25462,28.46824,Santa Cruz de Tenerife,Canary Islands,Spain,1
+8.96004,46.01008,Lugano,Ticino,Switzerland,1
+6.95406,46.25451,Monthey,Valais,Switzerland,1
+4.47917,51.9225,Rotterdam,South Holland,The Netherlands,2
+6.89583,52.21833,Enschede,Overijssel,The Netherlands,1
+5.17639,52.22333,Hilversum,North Holland,The Netherlands,1
+10.61667,36.4,Hammamet,Nabeul Governorate,Tunisia,1
+28.94966,41.01384,Istanbul,Istanbul,Türkiye,1
+30.5238,50.45466,Kiev,Kyiv City,Ukraine,4
+-0.12574,51.50853,London,England,United Kingdom,14
+-4.47427,57.32752,"Lewiston, NY",Scotland,United Kingdom,4
+-87.21691,30.42131,"Pensacola, FL",Florida,United States,2
+-75.16362,39.95238,"Philadelphia, PA",Pennsylvania,United States,20
+-74.32052,44.2948,"Saranac Lake, NY",New York,United States,1
+-105.9378,35.68698,"Santa Fe, NM",New Mexico,United States,4
+-119.69819,34.42083,"Santa Barbara, CA",California,United States,11
+-121.89496,37.33939,"San, Jose, CA",California,United States,1
+-121.89496,37.33939,"San Jose, CA",California,United States,33
+-122.41942,37.77493,"San Fransisco, CA",California,United States,1
+-122.41942,37.77493,"San Francisco, CA",California,United States,11
+-117.16472,32.71571,"San Diego, CA",California,United States,4
+-98.49363,29.42412,"San Antonio, TX",Texas,United States,3
+-79.99589,40.44062,"Pittsburgh, PA",Pennsylvania,United States,8
+-111.89105,40.76078,"Salt Lake City, UT",Utah,United States,5
+-80.23184,26.13421,"Plantation, FL",Florida,United States,2
+-82.53065,27.33643,"Sarasota, FL",Florida,United States,2
+-73.78457,43.08313,"Saratoga Springs, NY",New York,United States,19
+-73.78458,41.0051,"Scarsdale, NY",New York,United States,2
+-122.34474,47.62526,"Seatle, WA",Washington,United States,3
+-88.99063,40.5142,"Normal, IL",Illinois,United States,3
+-74.07542,40.94454,"North Bergen, NJ",New Jersey,United States,1
+-83.80882,39.92423,"Springfield, OH",Ohio,United States,1
+-74.40737,40.63371,"North Plainfield, NJ",New Jersey,United States,1
+-72.6412,42.32509,"Northampton, MA",Massachusetts,United States,4
+-86.26395,43.1689,"Norton, MA",Michigan,United States,1
+-89.64371,39.80172,"Springfield, IL",Illinois,United States,1
+-84.74523,39.507,"Oxford, OH",Ohio,United States,1
+-80.05337,26.71534,"Palm Beach, FL",Florida,United States,5
+-116.54529,33.8303,"Palm Springs, CA",California,United States,1
+-72.57453,42.25842,"South Hadley, MA",Massachusetts,United States,4
+-122.14302,37.44188,"Palo Alto, CA",California,United States,4
+-87.73339,42.03336,"Skokie, IL",Illinois,United States,2
+-87.71453,43.75083,"Sheboygan, WI",Wisconsin,United States,2
+-122.33207,47.60621,"Seattle, WA",Washington,United States,12
+-73.45291,44.69949,"Plattsburgh, NY",New York,United States,1
+-80.47423,35.67097,"Salisbury, NC",North Carolina,United States,1
+-74.57516,39.47845,"Pomona, NJ",New Jersey,United States,3
+-74.69266,41.37509,"Port Jervis, NY",New York,United States,1
+-73.71457,41.04093,"Purchase, NY",New York,United States,22
+-86.93668,40.41226,"Purdue, IN",Indiana,United States,1
+-72.66204,40.91704,"Riverhead, NY",New York,United States,1
+-74.11653,40.97926,"Ridgewood, NJ",New Jersey,United States,1
+-76.28522,36.84681,"Norfolk, VA",Virginia,United States,1
+-77.46026,37.55376,"Richmond, VA",Virginia,United States,5
+-117.39616,33.95335,"Riverside, CA",California,United States,2
+-73.91264,41.92676,"Rhinebeck, NY",New York,United States,1
+-75.92687,40.33565,"Reading, PA",Pennsylvania,United States,1
+-78.63861,35.7721,"Raleigh, NC",North Carolina,United States,1
+-73.83652,40.68149,"Queens, NY",New York,United States,8
+-73.83652,40.68149,"Queens,NY",New York,United States,1
+-80.57645,37.13179,"Radford, VA",Virginia,United States,2
+-91.40987,39.9356,"Quincy, IL",Illinois,United States,1
+-117.18254,34.05557,"Redlands, CA",California,United States,1
+-104.60914,38.25445,"Pueblo, CO",Colorado,United States,1
+-111.65853,40.23384,"Provo, UT",Utah,United States,3
+-71.41283,41.82399,"Providence, RI",Rhode Island,United States,6
+-70.2589,43.65737,"Portland, ME",Maine,United States,1
+-122.67621,45.52345,"Portland, OR",Oregon,United States,3
+-75.59937,38.36067,"Salisbury, MD",Maryland,United States,1
+-90.19789,38.62727,"Saint Louis, MO",Missouri,United States,1
+-121.4944,38.58157,"Sacramento, CA",California,United States,1
+-73.68374,40.98065,"Rye, NY",New York,United States,0
+-74.98131,44.66978,"Potsdam, NY",New York,United States,4
+-73.92097,41.70037,"Poughkeepsie, NY",New York,United States,6
+-70.77089,43.01342,"Rye Beach, NH",New Hampshire,United States,1
+-81.8393,41.4756,"Rocky River, OH",Ohio,United States,1
+-73.23622,43.51701,"Poultney, VT",Vermont,United States,2
+-70.62032,42.65565,"Rockport, MA",Massachusetts,United States,2
+-77.61556,43.15478,"Rochester, NY",New York,United States,7
+-79.94143,37.27097,"Roanoke, VA",Virginia,United States,2
+-74.65905,40.34872,"Princeton, NJ",New Jersey,United States,2
+-87.78285,42.72613,"Racine, WI",Wisconsin,United States,1
+-76.80773,42.0898,"Elmira, NY",New York,United States,3
+-73.69402,41.78509,"Millbrook, NY",New York,United States,1
+-75.74966,39.68372,"Newark, DE",Delaware,United States,1
+-104.70913,40.42331,"Greeley, CO",Colorado,United States,1
+-88.01983,44.51916,"Green Bay, WI",Wisconsin,United States,1
+-79.79198,36.07264,"Greensboro, NC",North Carolina,United States,5
+-79.79198,36.07264,"Greensboro, NC ",North Carolina,United States,1
+-73.62846,40.81066,"Greenvale, NY",New York,United States,2
+-73.62846,41.02649,"Greenwich, CT",Connecticut,United States,1
+-74.04347,40.88593,"Hackensack, NJ",New Jersey,United States,4
+-72.51852,42.36723,"Hadley, MA",Massachusetts,United States,2
+-74.49736,43.66112,"Hamilton, NY",New York,United States,1
+-76.34522,37.02987,"Hampton, VA",Virginia,United States,1
+-70.81199,42.11316,"Hanover, NH",Massachusetts,United States,2
+-74.15626,40.74649,"Harrison, NY",New Jersey,United States,7
+-73.72846,40.80066,"Great Neck, NY",New York,United States,2
+-78.86892,38.44957,"Harrisonburg, VA",Virginia,United States,1
+-122.0808,37.66882,"Haywood, CA",California,United States,1
+-112.03611,46.59271,"Helena, MT",Montana,United States,1
+-73.61874,40.70621,"Hempstead, NY",New York,United States,1
+-86.10893,42.78752,"Holland, MI",Michigan,United States,1
+-157.85833,21.30694,"Honolulu, HI",Hawaii,United States,2
+-95.36327,29.76328,"Houston, TX",Texas,United States,4
+-73.42568,40.86815,"Huntington, NJ",New York,United States,1
+-95.55078,30.72353,"Huntsville, TX",Texas,United States,1
+-86.15804,39.76838,"Indianapolis, IN",Indiana,United States,1
+-91.53017,41.66113,"Iowa City, IA",Iowa,United States,2
+-70.84116,42.67926,"Ipswich, MA",Massachusetts,United States,7
+-117.82311,33.66946,"Irvine, CA",California,United States,5
+-72.68509,41.76371,"Hartford, CT",Connecticut,United States,1
+-76.49661,42.44063,"Ithaca, NY",New York,United States,6
+-74.34375,43.05285,"Gloversville, NY",New York,United States,1
+-75.11184,39.70289,"Glassboro, NJ",New Jersey,United States,2
+-90.35984,38.95616,"Elsah, IL",Illinois,United States,2
+-73.97264,40.89288,"Englewood, NJ",New Jersey,United States,1
+-80.08506,42.12922,"Erie, PA",Pennsylvania,United States,2
+-74.17237,40.73566,"Essex, NY",New Jersey,United States,1
+-77.42998,37.24015,"Ettrick, VA",Virginia,United States,1
+-123.08675,44.05207,"Eugene, OR",Oregon,United States,2
+-87.69006,42.04114,"Evanston, IL",Illinois,United States,3
+-77.3411,38.96872,"Fairfax, VA",Virginia,United States,1
+-72.83204,41.71982,"Farmington, CT",Connecticut,United States,1
+-78.39194,37.3021,"Farmville, VA",Virginia,United States,1
+-94.15743,36.06258,"Fayetteville, AR",Arkansas,United States,2
+-87.67725,34.79981,"Florence, AL",Alabama,United States,1
+-118.25508,34.14251,"Glendale, CA",California,United States,2
+-73.81736,40.76538,"Flushing, NY",New York,United States,1
+-74.61849,40.02984,"Fort Dix, NJ",New Jersey,United States,1
+-77.41054,39.41427,"Frederick, MD",Maryland,United States,1
+-77.46054,38.30318,"Fredericksburg, VA",Virginia,United States,4
+-79.40579,42.30294,"Fredonia, NY",New York,United States,3
+-73.58318,40.6576,"Freeport, NY",New York,United States,1
+-119.77237,36.74773,"Fresno, CA",California,United States,2
+-80.14338,26.12231,"Ft. Lauderdale, FL",Florida,United States,3
+-82.32483,29.65163,"Gainesville, FL",Florida,United States,2
+-80.18381,25.97425,"Gainsville, FL",Florida,United States,1
+-74.57516,39.47845,"Galloway, NJ",New Jersey,United States,2
+-77.81695,42.7959,"Geneseo, NY",New York,United States,3
+-77.27397,39.84176,"Gettysburg, PA",Pennsylvania,United States,1
+-105.08442,40.58526,"Fort Collins, CO",Colorado,United States,2
+-90.28512,39.6937,"Jacksonville, IL",Illinois,United States,2
+-72.6804,44.63561,"Johnson, VT",Vermont,United States,1
+-81.11006,28.8461,"Kalamazoo, FL",Florida,United States,1
+-80.13005,25.79065,"Miami Beach, FL",Florida,United States,8
+-80.19366,25.77427,"Miami, FL",Florida,United States,8
+-73.10623,43.97339,"Middlebury, VT",Vermont,United States,1
+-74.4121,40.51872,"Middlesex County, NJ",New Jersey,United States,2
+-72.65065,41.56232,"Middletown, CT",Connecticut,United States,1
+-74.11709,40.39428,"Middletown, NY",New Jersey,United States,3
+-94.16249,45.5608,"St Cloud, MN",Minnesota,United States,1
+-87.90647,43.0389,"Milwaukee, WI",Wisconsin,United States,6
+-93.26384,44.97997,"Minneapolis, MN",Minnesota,United States,8
+-74.20903,40.82593,"Montclair, NJ",New Jersey,United States,2
+-86.86416,33.10067,"Montevallo, AL",Alabama,United States,1
+-96.76951,46.87386,"Moorhead, MN",Minnesota,United States,1
+-88.4465,44.20221,"Menasha, WI",Wisconsin,United States,1
+-79.9559,39.62953,"Morgantown, WV",West Virginia,United States,1
+-81.24487,41.53398,"Munson, OH",Ohio,United States,1
+-81.79596,26.14234,"Naples, FL",Florida,United States,3
+-86.78444,36.16589,"Nashville, TN",Tennessee,United States,4
+-74.45182,40.48622,"New Brunswick, NJ",New Jersey,United States,3
+-72.92816,41.30815,"New Haven, CT",Connecticut,United States,2
+-72.09952,41.35565,"New London, CT",Connecticut,United States,88
+-71.98508,43.41396,"New London, NH",New Hampshire,United States,1
+-90.07507,29.95465,"New Orleans, LA",Louisiana,United States,2
+-74.08681,41.74759,"New Paltz, NY",New York,United States,2
+-73.78235,40.91149,"New Rochelle, NY",New York,United States,1
+-74.00597,40.71427,"New York, NY",New York,United States,677
+-74.00597,40.71427,"New York,NY",New York,United States,2
+-80.81368,36.52319,"Mt. Airy, NC",North Carolina,United States,1
+-75.74966,39.68372,"Newark, NJ",Delaware,United States,2
+-89.86915,35.02387,"Memphis, TN",Tennessee,United States,2
+-94.88343,40.36077,"Maryville, MO",Missouri,United States,1
+-85.58723,42.29171,"Kalamazoo, MI",Michigan,United States,1
+-94.57857,39.09973,"Kansas City, MO",Missouri,United States,3
+-72.27814,42.93369,"Keene, NH",New Hampshire,United States,1
+-81.35789,41.15367,"Kent, OH",Ohio,United States,1
+-80.81417,25.10152,"Key West, FL",Florida,United States,2
+-71.46617,41.5501,"Kingstown, RI",Rhode Island,United States,2
+-83.92074,35.96064,"Knoxville, TN",Tennessee,United States,3
+-85.37828,32.64541,"Lee, MA",Alabama,United States,1
+-77.06228,40.96297,"Lewisburg, PA",Pennsylvania,United States,1
+-70.21478,44.10035,"Lewiston-Auburn, ME",Maine,United States,1
+-96.66696,40.8,"Lincoln, NE",Nebraska,United States,2
+-92.28959,34.74648,"Little Rock, AR",Arkansas,United States,2
+-106.30697,35.88808,"Los Alamos, NM",New Mexico,United States,1
+-118.24368,34.05223,"Los Angeles, CA",California,United States,21
+-118.24368,34.05223,"Los Angelos, CA",California,United States,2
+-85.75941,38.25424,"Louisville, KY",Kentucky,United States,3
+-101.85517,33.57786,"Lubbock, TX",Texas,United States,1
+-79.14225,37.41375,"Lynchburg, VA",Virginia,United States,2
+-90.6718,40.45921,"Macomb, IL",Illinois,United States,1
+-74.4171,40.75982,"Madison, NJ",New Jersey,United States,1
+-89.40123,43.07305,"Madison, WI",Wisconsin,United States,4
+-73.67402,40.67899,"Malverne, PA",New York,United States,1
+-73.73263,40.94871,"Mamaroneck, NY",New York,United States,4
+-73.05705,43.17702,"Manchester, VT",Vermont,United States,1
+-96.57167,39.18361,"Manhattan, KS",Kansas,United States,2
+-94.00915,44.15906,"Mankato, MN",Minnesota,United States,2
+-71.10616,42.41843,"Medford, MA",Massachusetts,United States,1
+-90.19789,38.62727,"St Louis, MI",Missouri,United States,3
+-56.18816,-34.90328,Montevideo,Montevideo Department,Uruguay,9
